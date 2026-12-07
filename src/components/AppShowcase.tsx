@@ -36,7 +36,7 @@ const downloadLinks = [
   {
     platform: 'Android',
     icon: '/google-play-svgrepo-com.svg',
-    url: 'https://expo.dev/artifacts/eas/K5x8b0MUdfJ8lDwSGVNrcK_WUCSiDfPZuZg442NlJkQ.apk',
+    url: 'https://github.com/bardsai/foreverfind-app-release/releases/download/1.3.0/application-90568f04-ffb4-4ec5-b868-02c46dc5bc07.apk',
     label: 'Android App',
     ctaTitle: 'Download for Android',
     ctaSub: 'Direct APK download',
