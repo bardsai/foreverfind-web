@@ -36,7 +36,7 @@ const downloadLinks = [
   {
     platform: 'Android',
     icon: '/google-play-svgrepo-com.svg',
-    url: 'https://expo.dev/artifacts/eas/0lIUMGFFeSatPu8-oVC53DuO5tmii3gHUdPqWMyWJjI.apk',
+    url: 'https://expo.dev/artifacts/eas/K5x8b0MUdfJ8lDwSGVNrcK_WUCSiDfPZuZg442NlJkQ.apk',
     label: 'Android App',
     ctaTitle: 'Download for Android',
     ctaSub: 'Direct APK download',
